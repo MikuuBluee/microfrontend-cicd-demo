@@ -4,8 +4,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Microfrontend - 2</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 80px; }
+        .btn { display: inline-block; padding: 12px 24px; margin: 10px; background: #007bff; color: white; text-decoration: none; border-radius: 6px; font-weight: bold; }
+        .btn:hover { background: #0056b3; }
+    </style>
 </head>
 <body>
     <h1>Hello World 2 - Microfrontend 2</h1>
+    <p>Berjalan di Kubernetes NodePort 30002</p>
+    <a href="http://10.100.27.116:30003" class="btn">Pindah ke Hello World 3 ➔</a>
+    <a href="http://10.100.27.116:30001" class="btn" style="background:#6c757d;">Ke Hello World 1</a>
 </body>
 </html>
