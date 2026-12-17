@@ -33,7 +33,7 @@ pipeline {
                         --api-key $CORTEX_API_KEY \
                         --api-key-id $CORTEX_API_KEY_ID \
                         code scan --directory . \
-                        --repo-id "MikuuBlue/microfrontend-cicd-demo" \
+                        --repo-id "MikuuBluee/microfrontend-cicd-demo" \
                         --branch "main"
                     '''
                 }
