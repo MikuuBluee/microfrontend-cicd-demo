@@ -32,7 +32,9 @@ pipeline {
                         cortexcli --api-base-url $CORTEX_API_BASE_URL \
                         --api-key $CORTEX_API_KEY \
                         --api-key-id $CORTEX_API_KEY_ID \
-                        code scan --directory .
+                        code scan --directory . \
+                        --repo-id "MikuuBlue/microfrontend-cicd-demo" \
+                        --branch "main"
                     '''
                 }
             }
